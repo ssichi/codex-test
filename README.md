@@ -1,2 +1,3 @@
-# codex-test
-Test
+{
+  "name": "codex-test"
+}
